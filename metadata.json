@@ -1,0 +1,6 @@
+{
+  "name": "HeartSync - Long Distance Couples Hub",
+  "description": "A dedicated connection and closeness platform for long-distance couples featuring dual timezone syncer, virtual touch pulse, AI love letter & date planner, open-when envelopes, and reunion countdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
